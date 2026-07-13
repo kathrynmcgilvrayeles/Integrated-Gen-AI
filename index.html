@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Integrated Gen AI: Google & Microsoft</title>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Open Sans', sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .container {
+            max-width: 900px; /* Widened slightly to accommodate more tabs nicely */
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+        }
+        h1 {
+            font-size: 2em;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        .suite-heading {
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #555;
+            margin: 25px 0 15px 0;
+            text-align: left;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+        }
+        .tabs {
+            display: flex;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        .tab {
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        .tab img, .tab svg {
+            width: 100px;
+            height: 50px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 3px solid transparent;
+            transition: all 0.3s ease;
+            display: block;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .tab:hover img, .tab:hover svg {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+        .tab.active img {
+            border-color: #00bec7; /* Google Active Color */
+        }
+        .tab.active svg {
+            border-color: #6a1b9a; /* Microsoft Active Color */
+        }
+        .tab-content {
+            padding: 25px;
+            text-align: left;
+            border: 2px solid #eee;
+            border-radius: 10px;
+            background: #fafafa;
+            margin-top: 15px;
+            min-height: 350px;
+            max-height: 400px;
+            overflow-y: auto;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.02);
+        }
+        .tab-content > div {
+            display: none;
+        }
+        .tab-content > div.active {
+            display: block;
+            animation: fadeIn 0.4s ease-in-out;
+        }
+        .tab-content h2 {
+            margin-top: 0;
+            color: #222;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+        }
+        .tab-content p {
+            line-height: 1.6;
+            color: #444;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(5px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Integrated Generative AI</h1>
+        <p>Explore how AI is natively integrated into both Google Workspace and Microsoft 365 to assist your training and productivity workflows.</p>
+
+        <!-- Google Workspace Section -->
+        <div class="suite-heading">Google Workspace (Gemini)</div>
+        <ul class="tabs">
+            <li class="tab active" data-tab="tab1">
+                <img src="https://i.imgur.com/Q7YLA6B.png" alt="Gmail">
+            </li>
+            <li class="tab" data-tab="tab2">
+                <img src="https://i.imgur.com/i7hcnvS.png" alt="Google Docs">
+            </li>
+            <li class="tab" data-tab="tab3">
+                <img src="https://i.imgur.com/FUn7Bg7.png" alt="Google Slides">
+            </li>
+            <li class="tab" data-tab="tab4">
+                <img src="https://i.imgur.com/g7V5l9D.png" alt="Google Vids">
+            </li>
+            <li class="tab" data-tab="tab5">
+                <img src="https://i.imgur.com/qeMTg7f.png" alt="Google Sheets">
+            </li>
+            <li class="tab" data-tab="tab6">
+                <img src="https://i.imgur.com/7rcxTMf.png" alt="NotebookLM">
+            </li>
+        </ul>
+
+        <!-- Microsoft 365 Section -->
+        <div class="suite-heading">Microsoft 365 (Copilot)</div>
+        <ul class="tabs">
+            <li class="tab" data-tab="tab7">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50">
+                    <rect width="100" height="50" fill="#0078D4" rx="5"/>
+                    <text x="50" y="27" fill="#fff" font-family="sans-serif" font-weight="bold" font-size="14" dominant-baseline="middle" text-anchor="middle">Outlook</text>
+                </svg>
+            </li>
+            <li class="tab" data-tab="tab8">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50">
+                    <rect width="100" height="50" fill="#2B579A" rx="5"/>
+                    <text x="50" y="27" fill="#fff" font-family="sans-serif" font-weight="bold" font-size="14" dominant-baseline="middle" text-anchor="middle">Word</text>
+                </svg>
+            </li>
+            <li class="tab" data-tab="tab9">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50">
+                    <rect width="100" height="50" fill="#B7472A" rx="5"/>
+                    <text x="50" y="27" fill="#fff" font-family="sans-serif" font-weight="bold" font-size="14" dominant-baseline="middle" text-anchor="middle">PowerPoint</text>
+                </svg>
+            </li>
+            <li class="tab" data-tab="tab10">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50">
+                    <rect width="100" height="50" fill="#6264A7" rx="5"/>
+                    <text x="50" y="27" fill="#fff" font-family="sans-serif" font-weight="bold" font-size="14" dominant-baseline="middle" text-anchor="middle">Teams</text>
+                </svg>
+            </li>
+            <li class="tab" data-tab="tab11">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50">
+                    <rect width="100" height="50" fill="#217346" rx="5"/>
+                    <text x="50" y="27" fill="#fff" font-family="sans-serif" font-weight="bold" font-size="14" dominant-baseline="middle" text-anchor="middle">Excel</text>
+                </svg>
+            </li>
+            <li class="tab" data-tab="tab12">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 50">
+                    <rect width="100" height="50" fill="#7719AA" rx="5"/>
+                    <text x="50" y="27" fill="#fff" font-family="sans-serif" font-weight="bold" font-size="14" dominant-baseline="middle" text-anchor="middle">OneNote</text>
+                </svg>
+            </li>
+        </ul>
+
+        <!-- Content Display Window -->
+        <div class="tab-content">
+            
+            <!-- Google Content -->
+            <div id="tab1" class="active">
+                <h2>Gmail</h2>
+                <p>Gemini appears on the right hand side of the screen so you do not need to leave Gmail to use Gemini. Below are some examples of how Gemini can assist your Gmail workflow. <br><br>
+                <b>Summarise Email Threads</b> -  Gemini can summarise lengthy email threads, saving trainers time and effort. This is especially useful for staying updated on complex discussions or projects. <br><br>
+                <b>Suggest Responses</b> -  It can suggest responses to emails, making it easier for trainers to communicate effectively. This is helpful for trainers who are short on time or who need help finding the right words. <br><br>
+                <b>Draft Emails</b> - Gemini can draft emails from scratch, based on a trainer's instructions. This is useful for creating professional emails quickly and easily. <br><br>
+                <b>Find Information</b> - Gemini can quickly find information in a trainer's inbox, such as past conversations, documents, or attachments. This is helpful for trainers who need to recall specific details that are not picked up in a general search. <br><br>
+                <b>Provide Feedback and Use Templates</b> - Gemini can help trainers provide feedback on learner work by suggesting constructive comments and even using pre-written templates for common feedback scenarios. This streamlines the feedback process and ensures consistency. It could also help trainers create their own templates for reuse.</p> 
+            </div>
+            
+            <div id="tab2">
+                <h2>Google Docs</h2>
+                <p>Once again, Gemini can appear alongside the document on the right-hand side. Select the Gemini icon on the top right and it will add Gemini to the right hand side of the screen.  <br><br> 
+                <b>Lesson Plans</b>  -  Generate outlines, activities, and initial content based on topic and objectives.<br><br>
+                <b>Training Materials</b>  -  Create quizzes and assessments, workbooks, handouts, presentations, and guides quickly and easily.<br><br>
+                <b>Trainee Feedback</b> -  Suggest constructive criticism and identify areas for improvement.<br><br>
+                <b>Research Summaries</b> -  Condense lengthy articles and papers to key findings.</p> 
+            </div>
+            
+            <div id="tab3">
+                <h2>Google Slides</h2>
+                <p>Once again, Gemini can appear on the right-hand side of the screen. It can help you develop images, slides and content for your presentation. SlidesAI is a great tool that can be used as an extension in Google Slides. Provide the content topic or information and it will create the entire presentation for you. There is a free and a paid version.</p> 
+            </div>
+            
+            <div id="tab4">
+                <h2>Google Vids</h2>
+                <p>Google Vids was launched to Workspace customers in Dec 2024. It can create videos from scratch using stock media, templates, and scripts on the platform. The editing process is very user-friendly and requires minimal video editing experience because it is so intuitive. <br><br>   
+                I love the stock images choices, the templates, background music options and scripts is awesome. The platform can generate the scripts for narration for you, or you can write and record them yourself. You can use the AI voiceover if you don't like to record your own narration. <br><br> At the moment, there is only a man with a US accent for the narrator, but they are working on more accents and gender choices for the narrator.</p> 
+            </div>
+            
+            <div id="tab5">
+                <h2>Google Sheets</h2>
+                <p>Once again, Gemini can appear on the top right-hand side of the screen. It means that it can make changes within your document without you have to leave the screen. <br><br> 
+                <b>Clean & Format Data</b> -  Suggest formulas to standardise data, remove duplicates, and fix errors. <br><br>
+                <b>Visualise Data</b> -  Recommend and generate charts (e.g., bar graphs) to understand performance trends. <br><br>
+                <b>Analyse Data</b> -  Perform statistical calculations (averages, etc.) and answer specific questions about scores. <br><br>
+                <b>Identify Trends</b> -  Highlight struggling learners, weak areas, and correlations between assessments.</p> 
+            </div>
+            
+            <div id="tab6">
+                <h2>NoteBookLM</h2>
+                <p><b>NotebookLM</b> was introduced to the market in May 2024 and its use is now widely adopted. Notebook LM helps you deeply learn and research. There are so many uses for this app, but here are the ones I use regularly. <br><br>
+                <b>Custom Learning Resources</b> - Upload course materials and get summaries, study guides, and FAQs. <br><br>
+                <b>Stay Current</b> -  Upload research and quickly summarise key findings and trends. <br><br>
+                <b>Engaging Activities</b> -  Use lesson plans to brainstorm interactive activities and prompts. <br><br>
+                <b>Personalised Feedback</b> -  Upload learner work and identify strengths and weaknesses for targeted feedback. <br><br>
+                <b>Podcast Creation</b> -  Upload transcripts, notes, and related materials to help plan, structure, and even generate scripts or talking points for educational podcasts. <br><br>
+                <b>Mapping</b> - Mapping content and assessments against Unit Guide requirements. It can identify gaps.  <br><br>
+                <b>Superceded quals</b> - It can map superseded units to identify gaps. It can make suggestions for assessment on how to fill the gaps. E.g. Interview or quiz questions or a practical assessment.  <br><br>
+                <b>Identify gaps in learner work</b> -  Very useful for RPL as it analyses a range of media in a learner's Portfolio.  <br><br>
+                <b>Cluster units</b> - It can identify duplicate Elements and PC and identify gaps all the while mapping it to the Unit Guide.</p> 
+            </div>
+
+            <!-- Microsoft Content -->
+            <div id="tab7">
+                <h2>Copilot in Outlook</h2>
+                <p>Copilot in Outlook integrates directly into your inbox to help trainers manage communications more effectively without leaving the app. <br><br>
+                <b>Summarise Email Threads</b> - Instantly catch up on long, complex email threads from learners or faculty. Copilot highlights the key decisions and actions required. <br><br>
+                <b>Draft Emails</b> - Provide a short prompt, and Copilot will draft a full email. You can easily adjust the tone (e.g., professional, encouraging, direct) and length before sending. <br><br>
+                <b>Coaching by Copilot</b> - Before sending sensitive feedback or broad announcements, Copilot can analyse your draft and offer suggestions to improve clarity, tone, and reader sentiment. <br><br>
+                <b>Find Information</b> - Quickly search across your entire Microsoft 365 ecosystem (emails, Teams chats, and OneDrive documents) directly from the Outlook search bar using natural language.</p> 
+            </div>
+            
+            <div id="tab8">
+                <h2>Copilot in Word</h2>
+                <p>Copilot lives directly on the Word canvas and in a sidebar panel, transforming how trainers create and edit documents. <br><br> 
+                <b>Draft Training Materials</b> - Generate comprehensive first drafts for lesson plans, training manuals, or assignment briefs simply by referencing existing files or entering a descriptive prompt.<br><br>
+                <b>Rewrite and Refine</b> - Highlight a section of text that feels too complex for trainees and ask Copilot to "Rewrite this to be more concise" or "Make this easier to understand."<br><br>
+                <b>Chat with Your Document</b> - Open a lengthy curriculum document and ask Copilot questions like, "What are the key learning outcomes in module 3?" to get instant answers without scrolling.<br><br>
+                <b>Generate Summaries</b> - Instantly condense long reports, research papers, or policy updates into digestible bullet points for your classes.</p> 
+            </div>
+            
+            <div id="tab9">
+                <h2>Copilot in PowerPoint</h2>
+                <p>Copilot in PowerPoint helps trainers overcome the blank slide by generating, designing, and organising presentations directly within the application.<br><br>
+                <b>Create from Word</b> - Ask Copilot to turn a comprehensive Word document (like a syllabus or lesson plan) into a fully structured slide deck complete with speaker notes.<br><br>
+                <b>Organise and Restructure</b> - Copilot can automatically group slides into logical sections, add transition slides, and ensure your training flows smoothly.<br><br>
+                <b>Generate Custom Visuals</b> - Need a specific image for a slide? Copilot integrates with DALL-E, allowing you to generate custom graphics simply by describing what you need.<br><br>
+                <b>Summarise Presentations</b> - Extract the core messages and action items from lengthy slide decks shared by other educators.</p> 
+            </div>
+
+            <div id="tab10">
+                <h2>Copilot in Teams</h2>
+                <p>Copilot in Teams is a game-changer for virtual training sessions, workshops, and faculty meetings.<br><br>
+                <b>Intelligent Meeting Summaries</b> - If you join a session late, ask Copilot "What did I miss?" to get a real-time summary. After the meeting, it generates detailed notes, action items, and identifies who said what.<br><br>
+                <b>Real-time Q&A</b> - During a training session, privately ask Copilot questions like "What questions remain unanswered?" to ensure no trainee is left behind.<br><br>
+                <b>Information Retrieval</b> - Use the Microsoft 365 Chat (formerly Business Chat) within Teams to synthesize information across all your apps. E.g., "Summarise the emails and chats I had with John about his assessment."<br><br>
+                <b>Draft Messages</b> - Quickly draft professional announcements or responses in training channels with adjustable tone.</p> 
+            </div>
+
+            <div id="tab11">
+                <h2>Copilot in Excel</h2>
+                <p>Copilot in Excel makes data analysis accessible, helping trainers track learner progress and assessment data without needing to memorize complex formulas (Note: Data must be formatted as a Table). <br><br> 
+                <b>Analyse Data Naturally</b> - Ask natural language questions like "What is the average score for the practical assessment?" or "Which learners are trending downward?" <br><br>
+                <b>Generate Formula Columns</b> - Describe what you want to calculate (e.g., "Add a column that calculates the total score minus the penalty points") and Copilot will generate the correct formula.<br><br>
+                <b>Highlight Trends</b> - Ask Copilot to automatically apply conditional formatting to identify top performers or those who need extra support.<br><br>
+                <b>Create Instant Visualisations</b> - Instantly generate charts, graphs, and PivotTables to visualise class performance trends for reports.</p> 
+            </div>
+
+            <div id="tab12">
+                <h2>Copilot in OneNote / Loop</h2>
+                <p>While Microsoft has several tools for knowledge management, Copilot in OneNote (and Microsoft Loop) serves as the primary equivalent for synthesizing research and notes. <br><br>
+                <b>Synthesise Notes</b> - Select a massive page of lecture notes or research clippings and have Copilot summarise the main points into a clean study guide format. <br><br>
+                <b>Create Action Plans</b> - Turn rough brainstorming notes from a curriculum meeting into a structured project plan with deliverables. <br><br>
+                <b>Drafting Ideas</b> - Brainstorm new interactive activities or assessment questions directly on the OneNote canvas using prompts. <br><br>
+                <b>Chat with Notes</b> - Ask Copilot questions to retrieve specific facts or dates buried deep within your various notebooks, making it easier to build out comprehensive training materials.</p> 
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        const tabs = document.querySelectorAll('.tab');
+        const tabContents = document.querySelectorAll('.tab-content > div');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const targetTab = document.getElementById(tab.dataset.tab);
+                
+                // Remove active class from all tabs across both suites
+                tabs.forEach(t => t.classList.remove('active'));
+                
+                // Remove active class from all content divs
+                tabContents.forEach(tc => tc.classList.remove('active'));
+                
+                // Add active class to the clicked tab and its target content
+                tab.classList.add('active');
+                targetTab.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>
